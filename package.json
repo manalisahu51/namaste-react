@@ -1,0 +1,24 @@
+{
+  "name": "namastereact",
+  "version": "1.0.0",
+  "description": "This is namaste react buy Akshay Saini",
+  "keywords": [],
+  "homepage": "https://github.com/manalisahu51/namaste-react#readme",
+  "bugs": {
+    "url": "https://github.com/manalisahu51/namaste-react/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manalisahu51/namaste-react.git"
+  },
+  "license": "ISC",
+  "author": "Akshay Saini",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
